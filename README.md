@@ -151,8 +151,6 @@ npm run test:watch      # Watch mode
 npm run test:coverage   # With coverage report
 ```
 
-**Test Coverage**: 100% for core business logic (rate limiter & Redis client)
-
 ### Frontend Tests  
 ```bash
 cd frontend
@@ -160,20 +158,10 @@ npm test                 # Run all tests
 npm run test:watch      # Watch mode
 npm run test:coverage   # With coverage report
 ```
-
-**Test Coverage**: 91.66% overall coverage
-- **Hooks**: 96.42% coverage (useBuyCorn, useGetCorn)
-- **Components**: 75% coverage (CornBuyer)
-
 **Test Suites**:
 - Hook tests (API calls, error handling, loading states)
 - Component tests (rendering, user interactions, accessibility)
 
-### Manual Testing
-1. Open the frontend at `http://localhost:3000`
-2. Click "Buy Corn" - should succeed (200 response)
-3. Click again immediately - should be rate limited (429 response)
-4. Wait 60 seconds and try again - should succeed
 
 ## Monitoring
 
